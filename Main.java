@@ -38,7 +38,8 @@ public class Main {
                     System.out.println("Началось скачивание mp3-файла...");
                     downloadFile(musicUrl, musicPath);
                     System.out.println("mp3-файл: " + musicPath);
-                } catch (IOException e) {
+                } 
+                catch (IOException e) {
                     System.err.println("Ошибка при скачивании mp3-файла: " + e.getMessage());
                 }
             });
